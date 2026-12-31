@@ -1,7 +1,7 @@
 apiVersion: apps/v1
 kind: Deployment
 metadata:
-  name: nginx
+  name: app-2
   labels:
     project: app-2
     purpose: ingress-demo
@@ -18,8 +18,8 @@ spec:
         purpose: ingress-demo
     spec:
       containers:
-      - image: app-2
-        name:  keshava9100/app2:1.0.0
+      - image: keshava9100/app2:1.0.0
+        name: app-2
         ports:
         - containerPort: 80
 
